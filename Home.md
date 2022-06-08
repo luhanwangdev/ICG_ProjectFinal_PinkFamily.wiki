@@ -6,7 +6,14 @@ In the beginning,there is a simple background information about our game. "In 60
 ### Mode:   
 _**Special Force**_ : Is to shoot _**Peppa Pigs**_ in order to protect the power gems tower.  
 _**Sapper**_ : To drive a tower crane put every _**Peppa Pigs**_ which want to enter the power gems tower to the jail.  
-_**Survive**_ : Go to collect the power gems and avoid being attacked by _**Peppa Pigs**_ and killed.  
+_**Survive**_ : Go to collect the power gems and avoid being attacked by _**Peppa Pigs**_ and killed.
+### Back Ground Music  
+There are several BGM during the playing.
+* First, the scene is brought into the matching music above the feild, as if taking a helicopter to the battlefield.
+* And there are different mode to choose which contain with different BGM. 
+* For example, _**Special Force**_ is a kind of battling music, and there is a special sound effect when the gun is fired.
+* For _**Survive**_ is a kind of nervous music, and you can even hear _**Peppa Pigs'**_ voice when they near you.
+* Last but not least, we also have two different kinds of BGM while GameOver or Complete.  
 ## Mode 1:_Special Force_
 ### Introduction
 In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs**_ keep landing and move forward to power gems tower. You have to shoot them die in order to protect the tower and yourself. But you have only three lives, so be careful while playing.  
@@ -41,7 +48,7 @@ Your initial score is **100**, each time you get one power gem you get **10 poin
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E7%94%9F%E5%AD%98%E9%96%8B%E5%A7%8B.gif" width="480">  
 
 2. Attack by _**Peppa Pigs**_ too many times and die
-<img src="
+
 
 3. Finally collect four power gems and move to altar and win
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E7%94%9F%E5%AD%98%E5%8B%9D%E5%88%A9.gif" width="480">
