@@ -23,7 +23,7 @@ Your initial score is **zero**, and sevral _**Peppa Pigs**_ will land here and b
 ### Introduction
 You are the operator of a tower crane, your task is to protect the power gems tower from four _**Peppa Pigs**_ on the field, and to catch at least one of them before they enter the tower, put them in jail and burn them, so you can succeed.  
 ### Point Counting
-Your initial score is **100**, and there are four _**Peppa Pigs**_ landing in the feild and move to the power gem tower. You have to control **tower crane** to grab _**Peppa Pigs**_ and throw them in to the **fire jail**. However, each one _**Peppa Pig**_ who enter the power gem tower will minus you **25 points**, and if your score turns to **zero** (which means you can't even stop one _**Peppa Pig**_ from entering the tower), you will lose the game.   
+Your initial score is **0**, and there are four _**Peppa Pigs**_ landing in the feild and move to the power gem tower. You have to control **tower crane** to grab _**Peppa Pigs**_ and throw them in to the **fire jail**, each time you get **10 points**. However, each one _**Peppa Pig**_ who enter the power gem tower will minus you **25 points**, and if your score turns to **zero** (which means you can't even stop one _**Peppa Pig**_ from entering the tower), you will lose the game.   
 ### Special Function  
 1. Change Camera to catch _**Peppa Pigs**_ easily  
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E6%8A%93%E8%B1%AC%E9%96%8B%E5%A7%8B.gif" width="480">
