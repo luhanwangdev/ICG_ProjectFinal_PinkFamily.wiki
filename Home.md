@@ -32,4 +32,5 @@ You are the operator of a tower crane, your task is to protect the power gems to
 ### Introduction
 You are a space warrior who collects power gems, but there are many _**Peppa Pigs**_ guarding the ancient city, so you must collect four power gems in the ancient city within the time limit of two minutes and without being attacked and die, and finally walk to the central altar to accomplish the task.  
 ### Special Function
- 
+1. Start the game below the stair and start finding power gems  
+<img src=" 
