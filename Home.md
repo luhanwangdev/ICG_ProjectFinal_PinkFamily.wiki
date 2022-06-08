@@ -10,6 +10,8 @@ _**Survive**_ : Go to collect the power gems and avoid being attacked by _**Pepp
 ### Introduction
 In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs**_ keep landing and move forward to power gems tower. You have to shoot them die in order to protect the tower and yourself. But you have only three lives, so be careful while playing.  
 ### Special Function
+1. Shooting with fire bullets  
+
 ## Mode 2:_Sapper_
 ### Introduction
 You are the operator of a tower crane, your task is to protect the power gems tower from four _**Peppa Pigs**_ on the field, and to catch at least one of them before they enter the tower, put them in jail and burn them, so you can succeed.  
