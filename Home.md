@@ -30,7 +30,9 @@ You are the operator of a tower crane, your task is to protect the power gems to
 
 ## Mode 3:_Survive_
 ### Introduction
-You are a space warrior who collects power gems, but there are many _**Peppa Pigs**_ guarding the ancient city, so you must collect four power gems in the ancient city within the time limit of two minutes and without being attacked and die, and finally walk to the central altar to accomplish the task.  
+You are a space warrior who collects power gems, but there are many _**Peppa Pigs**_ guarding the ancient city, so you must collect four power gems in the ancient city within the time limit of two minutes and without being attacked and die, and finally walk to the central altar to accomplish the task. 
+### Point Counting
+Your initial score is 100, each time you get one power gem you get 10 points, and you will become invincible for 10 sec that _**Peppa Pigs**_ get away from you, and you can even get 10 points while you hit _**Peppa Pigs**_.However, in usual time, _**Peppa Pigs**_ detect you in a certain range, when it detect you it will become blue and attack you to minus you 20 points. If your **score drops to zero** or the **2-minutes time limit espires** , you're dead; If you get four power gems and finally reach the altar which is in the middle of the ancient city with your score is higher than 0, you win the game.   
 ### Special Function
 1. Start the game below the stair and start finding power gems  
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E7%94%9F%E5%AD%98%E9%96%8B%E5%A7%8B.gif" width="480">  
