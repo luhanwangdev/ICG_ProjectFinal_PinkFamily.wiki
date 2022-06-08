@@ -14,6 +14,7 @@ In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs
 ### Special Function
 1. Shooting with fire bullets   
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">  
+jiji  
 2. Game Over  
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A%E6%AD%BB%E4%BA%A1.gif" width="480">   
 ## Mode 2:_Sapper_
