@@ -1,8 +1,8 @@
 Welcome to the ICG_ProjectFinal_G3 wiki!
 # Pink Family
 ## Introduction
-In the beginning,there is a simple background information about our game. "In 6000 AD,human move to a planet which is full of some power  gems. However, there are evil alien named _**Peppa Pig**_ who will enter power gems tower which is build by human and even attact human. So we need to get power gems and protect us from being attact by _**Peppa Pig**_."
-![開場動畫](https://user-images.githubusercontent.com/101960908/172616460-e2a1a81c-f7f9-45c4-9187-8ea3fdd96256.gif)
+In the beginning,there is a simple background information about our game. "In 6000 AD,human move to a planet which is full of some power  gems. However, there are evil alien named _**Peppa Pig**_ who will enter power gems tower which is build by human and even attact human. So we need to get power gems and protect us from being attact by _**Peppa Pig**_."  
+![開場動畫](https://user-images.githubusercontent.com/101960908/172616460-e2a1a81c-f7f9-45c4-9187-8ea3fdd96256.gif  width="480")
 ### And there are three different troops you can join which are :   
 _**Special Force**_ : Is to shoot _**Peppa Pigs**_ in order to protect the power gems tower.  
 _**Sapper**_ : To drive a tower crane put every _**Peppa Pigs**_ which want to enter the power gems tower to the jail.  
