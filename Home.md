@@ -10,7 +10,8 @@ _**Survive**_ : Go to collect the power gems and avoid being attacked by _**Pepp
 ## Mode 1:_Special Force_
 ### Introduction
 In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs**_ keep landing and move forward to power gems tower. You have to shoot them die in order to protect the tower and yourself. But you have only three lives, so be careful while playing.  
-  
+### Point Counting
+Your initial score is **zero**, and sevral _**Peppa Pigs**_ will land here and begin to move to power gem tower. And you should keep shooting with your **mouse** each time you get **10 points** while killing one _**Peppa Pig**_, and take you **one life** while one _**Peppa Pig**_ enter the power gem tower.After you lose all **three lives**, the game will end and show your final score.     
 ### Special Function
 1. Shooting with fire bullets   
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">   
@@ -21,6 +22,8 @@ In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs
 ## Mode 2:_Sapper_
 ### Introduction
 You are the operator of a tower crane, your task is to protect the power gems tower from four _**Peppa Pigs**_ on the field, and to catch at least one of them before they enter the tower, put them in jail and burn them, so you can succeed.  
+### Point Counting
+Your initial score is **100**, and there are four _**Peppa Pigs**_ landing in the feild and move to the power gem tower. You have to control tower crane to grab _**Peppa Pigs**_ and throw them in to the fire jail. However, each one _**Peppa Pig**_ who enter the power gem tower will minus you **25 points**, and if your score turns to zero (which means you can't even stop one _**Peppa Pig**_ from entering the tower), you will lose the game.   
 ### Special Function  
 1. Change Camera to catch _**Peppa Pigs**_ easily  
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E6%8A%93%E8%B1%AC%E9%96%8B%E5%A7%8B.gif" width="480">
@@ -32,7 +35,7 @@ You are the operator of a tower crane, your task is to protect the power gems to
 ### Introduction
 You are a space warrior who collects power gems, but there are many _**Peppa Pigs**_ guarding the ancient city, so you must collect four power gems in the ancient city within the time limit of two minutes and without being attacked and die, and finally walk to the central altar to accomplish the task. 
 ### Point Counting
-Your initial score is **100**, each time you get one power gem you get **10 points**, and you will become invincible for **10 sec** that _**Peppa Pigs**_ get away from you, and you can even get **10 points** while you hit _**Peppa Pigs**_.However, in usual time, _**Peppa Pigs**_ detect you in a certain range, when it detect you it will become _blue_ and attack you to minus you **20 points**. If your **score drops to zero** or the **2-minutes time limit espires** , you're dead; If you get four power gems and finally reach the **altar** which is in the middle of the ancient city with your score is higher than 0, you win the game.   
+Your initial score is **100**, each time you get one power gem you get **10 points**, and you will become invincible for **10 sec** that _**Peppa Pigs**_ get away from you, and you can even get **10 points** while you hit _**Peppa Pigs**_.However, in usual time, _**Peppa Pigs**_ detect you in a certain range, when it detect you it will become _blue_ and attack you to minus you **20 points**. If your **score drops to zero** or the **2-minutes time limit espires** , you're dead; If you get **four power gems** and finally reach the **altar** which is in the middle of the ancient city with your score is higher than 0, you win the game.   
 ### Special Function
 1. Start the game below the stair and start finding power gems  
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E7%94%9F%E5%AD%98%E9%96%8B%E5%A7%8B.gif" width="480">  
