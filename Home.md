@@ -21,7 +21,13 @@ In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs
 ## Mode 2:_Sapper_
 ### Introduction
 You are the operator of a tower crane, your task is to protect the power gems tower from four _**Peppa Pigs**_ on the field, and to catch at least one of them before they enter the tower, put them in jail and burn them, so you can succeed.  
-### Special Function
+### Special Function  
+1. Change Camera to catch _**Peppa Pigs**_ easily  
+<img src="
+
+2. Catch at least one _**Peppa Pig**_ into the jail to win the game  
+<img src="
+
 ## Mode 3:_Survive_
 ### Introduction
 You are a space warrior who collects power gems, but there are many _**Peppa Pigs**_ guarding the ancient city, so you must collect four power gems in the ancient city within the time limit of two minutes and without being attacked and die, and finally walk to the central altar to accomplish the task.  
