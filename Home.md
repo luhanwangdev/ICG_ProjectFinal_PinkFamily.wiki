@@ -10,11 +10,12 @@ _**Survive**_ : Go to collect the power gems and avoid being attacked by _**Pepp
 ## Mode 1:_Special Force_
 ### Introduction
 In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs**_ keep landing and move forward to power gems tower. You have to shoot them die in order to protect the tower and yourself. But you have only three lives, so be careful while playing.  
-<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">  
+  
 ### Special Function
-<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A%E6%AD%BB%E4%BA%A1.gif" width="480">
-1. Shooting with fire bullets  
-
+1. Shooting with fire bullets   
+<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">  
+2. Game Over
+<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A%E6%AD%BB%E4%BA%A1.gif" width="480">  
 ## Mode 2:_Sapper_
 ### Introduction
 You are the operator of a tower crane, your task is to protect the power gems tower from four _**Peppa Pigs**_ on the field, and to catch at least one of them before they enter the tower, put them in jail and burn them, so you can succeed.  
