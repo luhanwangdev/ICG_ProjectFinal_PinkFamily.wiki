@@ -8,10 +8,9 @@ _**Special Force**_ : Is to shoot _**Peppa Pigs**_ in order to protect the power
 _**Sapper**_ : To drive a tower crane put every _**Peppa Pigs**_ which want to enter the power gems tower to the jail.  
 _**Survive**_ : Go to collect the power gems and avoid being attacked by _**Peppa Pigs**_ and killed.  
 ## Mode 1:_Special Force_
-
-
 ### Introduction
 In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs**_ keep landing and move forward to power gems tower. You have to shoot them die in order to protect the tower and yourself. But you have only three lives, so be careful while playing.  
+<img src="https://github.com/r10521523/ICG_projectB_Group3/blob/main/camera_change.gif" width="480">  
 ### Special Function
 1. Shooting with fire bullets  
 
