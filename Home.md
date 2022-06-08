@@ -26,7 +26,7 @@ You are the operator of a tower crane, your task is to protect the power gems to
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E6%8A%93%E8%B1%AC%E9%96%8B%E5%A7%8B.gif" width="480">
 
 2. Catch at least one _**Peppa Pig**_ into the jail to win the game  
-<img src="
+<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E6%8A%93%E8%B1%AC%E7%8D%B2%E5%8B%9D.gif" width="480">
 
 ## Mode 3:_Survive_
 ### Introduction
