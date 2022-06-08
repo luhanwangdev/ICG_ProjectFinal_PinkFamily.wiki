@@ -42,3 +42,6 @@ Your initial score is **100**, each time you get one power gem you get **10 poin
 
 2. Attack by _**Peppa Pigs**_ too many times and die
 <img src="
+
+3. Finally collect four power gems and move to altar and win
+<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E7%94%9F%E5%AD%98%E5%8B%9D%E5%88%A9.gif" width="480">
