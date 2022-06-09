@@ -15,7 +15,7 @@ There are several BGM during the playing.
 * For example, _**Special Force**_ is a kind of battling music, and there is a special sound effect when the gun is fired.
 * For _**Survive**_ is a kind of nervous music, and you can even hear _**Peppa Pigs'**_ voice when they near you.
 * Last but not least, we also have two different kinds of BGM while GameOver or Complete.  
-## Mode 1:_Special Force_
+## Mode 1: _Special Force_
 ### Introduction
 In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs**_ keep landing and move forward to power gems tower. You have to shoot them die in order to protect the tower and yourself. But you have only three lives, so be careful while playing.  
 ### Point Counting
@@ -121,7 +121,7 @@ void DetectObject()
 
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A%E6%AD%BB%E4%BA%A1.gif" width="480">   
 
-## Mode 2:_Sapper_
+## Mode 2: _Sapper_
 ### Introduction
 You are the operator of a tower crane, your task is to protect the power gems tower from four _**Peppa Pigs**_ on the field, and to catch at least one of them before they enter the tower, put them in jail and burn them, so you can succeed.  
 ### Point Counting
@@ -135,7 +135,7 @@ Your initial score is **0**, and there are four _**Peppa Pigs**_ landing in the 
 
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E6%8A%93%E8%B1%AC%E7%8D%B2%E5%8B%9D.gif" width="480">
 
-## Mode 3:_Survive_
+## Mode 3: _Survive_
 ### Introduction
 You are a space warrior who collects power gems, but there are many _**Peppa Pigs**_ guarding the ancient city, so you must collect four power gems in the ancient city within the time limit of two minutes and without being attacked and die, and finally walk to the central altar to accomplish the task. 
 ### Point Counting
