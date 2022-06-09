@@ -21,10 +21,12 @@ In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs
 ### Point Counting
 Your initial score is **zero**, and sevral _**Peppa Pigs**_ will land here and begin to move to power gem tower. And you should keep shooting with your **mouse**, each time you get **10 points** while killing one _**Peppa Pig**_ and take you **one life** while one _**Peppa Pig**_ enter the power gem tower. After you lose all **three lives**, the game will end and show your final score.     
 ### Special Function
-1. Shooting with fire bullets   
+1. Shooting with fire bullets
+   _Notice: The fire bullet is a kind of elastic ball , it can bounce between the Rigid Body. Pigs will catch fire whenever they are hit by a fire bullet from the catapult._
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">   
 
 2. Game Over  
+
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A%E6%AD%BB%E4%BA%A1.gif" width="480">   
 
 ## Mode 2:_Sapper_
