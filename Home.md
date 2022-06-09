@@ -158,8 +158,12 @@ Your initial score is **100**, each time you get one power gem you get **10 poin
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%9C%B0%E5%9C%96%E5%B0%8E%E8%A6%BD2.gif" width="480">  
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%9C%B0%E5%9C%96%E5%B0%8E%E8%A6%BD3.gif" width="480">   
  
-## Detail
-* Mode 1:Create by 王律涵
-* Mode 2:Same as Project B
-* Mode 3:Create by 張奕棠
-* Animation & BGM:Create by 王律涵 
+# Works Assignment
+## Works for 王律涵
+* Mode 1  
+* Canvas Refresh(Button refresh, Mode Panel)     
+* Animation(Timeline)  
+* Audio  
+* Game Integration  
+## Works for 張奕棠
+* Mode 3  
