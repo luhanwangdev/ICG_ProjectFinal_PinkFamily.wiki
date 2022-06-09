@@ -54,7 +54,7 @@ Your initial score is **100**, each time you get one power gem you get **10 poin
 3. Finally collect four power gems and move to altar and win
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E7%94%9F%E5%AD%98%E5%8B%9D%E5%88%A9.gif" width="480">
 
- 4. Whole map traveling
+### Whole map traveling
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%9C%B0%E5%9C%96%E5%B0%8E%E8%A6%BD1.gif" width="480">  
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%9C%B0%E5%9C%96%E5%B0%8E%E8%A6%BD2.gif" width="480">  
-<img src="
+<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%9C%B0%E5%9C%96%E5%B0%8E%E8%A6%BD3.gif" width="480">  
