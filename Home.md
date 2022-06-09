@@ -21,11 +21,11 @@ In the beginning, you are a soldier in the center of the feild,and _**Peppa Pigs
 ### Point Counting
 Your initial score is **zero**, and sevral _**Peppa Pigs**_ will land here and begin to move to power gem tower. And you should keep shooting with your **mouse**, each time you get **10 points** while killing one _**Peppa Pig**_ and take you **one life** while one _**Peppa Pig**_ enter the power gem tower. After you lose all **three lives**, the game will end and show your final score.     
 ### Special Function
-**1. Shooting with fire bullets  **
+**1. Shooting with fire bullets**  
    _Notice: The fire bullet is a kind of elastic ball , it can bounce between the Rigid Body. Pigs will catch fire whenever they are hit by a fire bullet from the catapult._
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">   
 
-**2. Game Over ** 
+**2. Game Over**   
 
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A%E6%AD%BB%E4%BA%A1.gif" width="480">   
 
@@ -35,10 +35,12 @@ You are the operator of a tower crane, your task is to protect the power gems to
 ### Point Counting
 Your initial score is **0**, and there are four _**Peppa Pigs**_ landing in the feild and move to the power gem tower. You have to control **tower crane** to grab _**Peppa Pigs**_ and throw them in to the **fire jail**, each time you get **25 points**. If all of the Peppa Pigs arrive the Power Tower, you will loss the game.
 ### Special Function  
-**1. Change Camera to catch _**Peppa Pigs**_ easily ** 
+**1. Change Camera to catch _**Peppa Pigs**_ easily**  
+
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E6%8A%93%E8%B1%AC%E9%96%8B%E5%A7%8B.gif" width="480">
 
 **2. Catch at least one _**Peppa Pig**_ into the jail to win the game**  
+
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E6%8A%93%E8%B1%AC%E7%8D%B2%E5%8B%9D.gif" width="480">
 
 ## Mode 3:_Survive_
@@ -47,13 +49,16 @@ You are a space warrior who collects power gems, but there are many _**Peppa Pig
 ### Point Counting
 Your initial score is **100**, each time you get one power gem you get **10 points**, and you will become invincible for **10 sec** that _**Peppa Pigs**_ get away from you, and you can even get **10 points** while you hit _**Peppa Pigs**_.However, in usual time, _**Peppa Pigs**_ detect you in a certain range, when it detect you it will become _blue_ and attack you to minus you **20 points**. If your **score drops to zero** or the **2-minutes time limit espires** , you're dead; If you get **four power gems** and finally reach the **altar** which is in the middle of the ancient city with your score is higher than 0, you win the game.   
 ### Special Function
-**1. Start the game below the stair and start finding power gems ** 
+**1. Start the game below the stair and start finding power gems**   
+
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E7%94%9F%E5%AD%98%E9%96%8B%E5%A7%8B.gif" width="480">  
 
-**2. Attack by _**Peppa Pigs**_ too many times and die**
+**2. Attack by _**Peppa Pigs**_ too many times and die**  
+
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E7%94%9F%E5%AD%98%E6%AD%BB%E4%BA%A1.gif" width="480">
 
-**3. Finally collect four power gems and move to altar and win**
+**3. Finally collect four power gems and move to altar and win**  
+
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E7%94%9F%E5%AD%98%E5%8B%9D%E5%88%A9.gif" width="480">
 
 ### Whole map traveling
