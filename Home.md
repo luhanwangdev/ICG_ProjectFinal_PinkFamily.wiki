@@ -47,8 +47,77 @@ private void OnCollisionEnter(Collision collision)
         Destroy(this.gameObject);
     }
 ```
+**2. Health Update**  
 
-**2. Game Over**   
+```
+void HeartUpdate()
+    {
+        Arrive_count = WalkingPath.Arrive_count;
+        if(Arrive_count == 1)
+        {
+            m_Heart3.GetComponent<SpriteRenderer>().color = Color.black;
+            if(ForSoundOneShot)
+                this.GetComponent<AudioSource>().PlayOneShot(m_MinusHeart, 1f);
+            ForSoundOneShot = false;
+        }
+        else if (Arrive_count == 2)
+        {
+            m_Heart2.GetComponent<SpriteRenderer>().color = Color.black;
+            if (!ForSoundOneShot)
+                this.GetComponent<AudioSource>().PlayOneShot(m_MinusHeart, 1f);
+            ForSoundOneShot = true;
+        }
+        else if (Arrive_count == 3)
+        {
+            m_Heart1.GetComponent<SpriteRenderer>().color = Color.black;
+            ForSoundOneShot = true;
+            if (ForSoundOneShot)
+                this.GetComponent<AudioSource>().PlayOneShot(m_MinusHeart, 1f);
+            ForSoundOneShot = false;
+        } 
+    }
+```
+**3. Detect Peppa Pigs**  
+
+```
+void DetectObject()
+    {
+        Ray ray = new Ray(m_Zoom.transform.position, this.transform.forward);
+        RaycastHit hit;
+
+        if (Physics.Raycast(ray, out hit))
+        {
+            if (m_DetectedObject == hit.collider.gameObject)
+                return;
+             
+            RecoverDetectedObject();
+
+            if (hit.collider.tag == "Pig")
+            {
+                SkinnedMeshRenderer renderer = hit.collider.GetComponent<SkinnedMeshRenderer>();
+                if (renderer != null)
+                {
+                    renderer.material.color = Color.blue;
+                    m_DetectedObject = hit.collider.gameObject;
+                }
+            }
+        }
+        else
+        {
+            RecoverDetectedObject();
+        }
+    }
+
+    void RecoverDetectedObject()
+    {   
+        if (m_DetectedObject != null)
+        {
+            m_DetectedObject.GetComponent<SkinnedMeshRenderer>().material.color = Color.white;
+            m_DetectedObject = null;
+        }
+    }
+```
+**4. Game Over**   
 
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A%E6%AD%BB%E4%BA%A1.gif" width="480">   
 
