@@ -24,7 +24,7 @@ Your initial score is **zero**, and sevral _**Peppa Pigs**_ will land here and b
 **1. Shooting with fire bullets**  
    _Notice: The fire bullet is a kind of elastic ball , it can bounce between the Rigid Body. Pigs will catch fire whenever they are hit by a fire bullet from the catapult._  
 
-<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">  
+<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">    
 ```
 private void OnCollisionEnter(Collision collision)
     {
