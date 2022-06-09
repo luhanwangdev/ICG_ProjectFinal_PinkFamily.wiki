@@ -4,7 +4,7 @@ WebGL: https://homepage.ntu.edu.tw/~r10521523/
 ## Introduction
 In the beginning,there is a simple background information about our game. "In 6000 AD,human move to a planet which is full of some power  gems. However, there are evil alien named _**Peppa Pig**_ who will enter power gems tower which is build by human and even attact human. So we need to get power gems and protect us from being attact by _**Peppa Pig**_."  
 <img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E9%96%8B%E5%A0%B4%E5%8B%95%E7%95%AB.gif" width="480">  
-### Mode:   
+### Mode  
 _**Special Force**_ : Is to shoot _**Peppa Pigs**_ in order to protect the power gems tower.  
 _**Sapper**_ : To drive a tower crane put every _**Peppa Pigs**_ which want to enter the power gems tower to the jail.  
 _**Survive**_ : Go to collect the power gems and avoid being attacked by _**Peppa Pigs**_ and killed.
@@ -24,7 +24,28 @@ Your initial score is **zero**, and sevral _**Peppa Pigs**_ will land here and b
 **1. Shooting with fire bullets**  
    _Notice: The fire bullet is a kind of elastic ball , it can bounce between the Rigid Body. Pigs will catch fire whenever they are hit by a fire bullet from the catapult._  
 
-<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">   
+<img src="https://github.com/r10521523/ICG_ProjectFinal_G3/blob/master/gif/%E5%B0%84%E6%93%8A.gif" width="480">  
+```
+private void OnCollisionEnter(Collision collision)
+    {
+        if(collision.gameObject.tag == "Pig")
+        {
+            collision.gameObject.GetComponent<SkinnedMeshRenderer>().material.color = Color.red;
+            if (collision.gameObject.GetComponent<WalkingPath>().Dead == false)
+                Killed_count++;
+            collision.gameObject.GetComponent<WalkingPath>().Dead = true;
+            collision.gameObject.GetComponent<WalkingPath>().MoveSpeed = 0f; //No Move Pig
+            collision.gameObject.transform.GetChild(0).gameObject.SetActive(true); //Burn Pig
+            //Debug.Log(count);
+        }
+            Invoke("Destroy_Bullet", 1f);
+    }
+
+    void Destroy_Bullet()
+    {
+        Destroy(this.gameObject);
+    }
+```  
 
 **2. Game Over**   
 
