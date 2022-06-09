@@ -161,8 +161,8 @@ Your initial score is **100**, each time you get one power gem you get **10 poin
 # Works Assignment
 ## Works for 王律涵
 * Mode 1  
-* Canvas Refresh(Button refresh, Mode Panel)     
-* Animation(Timeline)  
+* Canvas Refresh( Button refresh, Mode Panel )     
+* Animation( Timeline )  
 * Audio  
 * Game Integration  
 ## Works for 張奕棠
